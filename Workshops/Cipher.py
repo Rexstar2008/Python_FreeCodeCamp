@@ -13,3 +13,4 @@ for char in text.lower():
         encrypted_text += alphabet[new_index]
 print('plain text:', text)
 print('encrypted text:', encrypted_text)
+print("/n")
